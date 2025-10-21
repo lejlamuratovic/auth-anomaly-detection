@@ -1,5 +1,3 @@
-# Authentication Anomaly Detection
-
 ## Project Structure
 
 ```
