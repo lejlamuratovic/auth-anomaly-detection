@@ -14,7 +14,7 @@ class DatasetConfig(BaseModel):
     name: str = Field(..., description="Dataset name")
     version: str = Field(..., description="Dataset version")
     timezone: str = Field(default="UTC", description="Timezone for timestamps")
-    date_range: List[str] = Field(..., description="Start and end dates [YYYY-MM-DD, YYYY-MM-DD]")
+    date_range: Optional[List[str]] = Field(None, description="Start and end dates [YYYY-MM-DD, YYYY-MM-DD]")
     path_raw: str = Field(..., description="Path to raw dataset file")
     
     columns: Dict[str, str] = Field(
@@ -33,6 +33,9 @@ class DatasetConfig(BaseModel):
     # Validate date range
     @validator('date_range')
     def validate_date_range(cls, v):
+        if v is None:
+            return v
+            
         if len(v) != 2:
             raise ValueError("date_range must contain exactly 2 dates [start, end]")
         
@@ -232,19 +235,6 @@ class ExperimentConfig(BaseModel):
 
 # Load and validate experiment configuration from YAML file
 def load_config(config_path: str | Path) -> ExperimentConfig:
-    """
-    Load and validate experiment configuration from YAML file.
-    
-    Args:
-        config_path: Path to YAML configuration file
-        
-    Returns:
-        Validated ExperimentConfig object
-        
-    Raises:
-        FileNotFoundError: If config file doesn't exist
-        ValueError: If config is invalid
-    """
     config_path = Path(config_path)
     
     if not config_path.exists():

@@ -1,0 +1,22 @@
+{
+  "scenario_name": "low_and_slow",
+  "total_events": 438004,
+  "clean_events": 437816,
+  "attack_events": 188,
+  "attack_ratio_pct": 0.04292198244764888,
+  "num_bursts": 3,
+  "time_range": {
+    "start": "2015-03-01T03:50:27+00:00",
+    "end": "2015-03-01T05:22:37+00:00",
+    "duration_hours": 1.5361111111111112
+  },
+  "config": {
+    "enabled": true,
+    "count": 3,
+    "rate_per_min": 1.0,
+    "target_users": 10,
+    "duration_min": 60,
+    "source_ips": 1,
+    "seed": 44
+  }
+}

@@ -50,7 +50,7 @@ data/raw/*.parquet
 data/interim/*.parquet
 data/features/*.parquet
 data/synthetic/*.parquet
-!data/raw/auth.txt.gz
+data/raw/auth.txt.gz
 
 # Keep directory structure but ignore contents
 data/raw/.gitkeep

@@ -1,0 +1,286 @@
+{
+  "credential_stuffing": {
+    "scenario_name": "credential_stuffing",
+    "total_events": 452785,
+    "attack_events": 14969,
+    "clean_events": 437816,
+    "attack_bursts": 3,
+    "duration_hours": 1.5361111111111112,
+    "detectors": {
+      "per_source_rate": {
+        "detector_name": "per_source_rate",
+        "event_metrics": {
+          "tp": 14099,
+          "fp": 0,
+          "fp_contaminated": 157,
+          "fp_total": 157,
+          "fn": 870,
+          "tn": 437659,
+          "precision": 0.9889870931537598,
+          "recall": 0.9418798850958647,
+          "f1": 0.9648588537211292,
+          "fp_per_hour": 0.0,
+          "total_attacks": 14969,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 3,
+          "burst_recall": 1.0,
+          "ttfa_median_seconds": 26.905475,
+          "ttfa_mean_seconds": 25.551598333333335,
+          "ttfa_list": [
+            22.262083,
+            26.905475,
+            27.487237
+          ]
+        },
+        "runtime_ms": 1.7926659998011019
+      },
+      "per_user_rate": {
+        "detector_name": "per_user_rate",
+        "event_metrics": {
+          "tp": 14798,
+          "fp": 0,
+          "fp_contaminated": 8843,
+          "fp_total": 8843,
+          "fn": 171,
+          "tn": 428973,
+          "precision": 0.6259464489657798,
+          "recall": 0.9885763912084976,
+          "f1": 0.7665371665371666,
+          "fp_per_hour": 0.0,
+          "total_attacks": 14969,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 3,
+          "burst_recall": 1.0,
+          "ttfa_median_seconds": 6.972895,
+          "ttfa_mean_seconds": 7.081061000000001,
+          "ttfa_list": [
+            7.359495,
+            6.910793,
+            6.972895
+          ]
+        },
+        "runtime_ms": 1.619125000161148
+      },
+      "improved_isolation_forest": {
+        "detector_name": "improved_isolation_forest",
+        "event_metrics": {
+          "tp": 1,
+          "fp": 18,
+          "fp_contaminated": 15,
+          "fp_total": 33,
+          "fn": 14968,
+          "tn": 437783,
+          "precision": 0.029411764705882353,
+          "recall": 6.680472977486806e-05,
+          "f1": 0.00013330667199893355,
+          "fp_per_hour": 11.717902350813743,
+          "total_attacks": 14969,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 1,
+          "burst_recall": 0.3333333333333333,
+          "ttfa_median_seconds": 1.60005,
+          "ttfa_mean_seconds": 1.60005,
+          "ttfa_list": [
+            1.60005
+          ]
+        },
+        "runtime_ms": 55964.485709000204
+      }
+    }
+  },
+  "low_and_slow": {
+    "scenario_name": "low_and_slow",
+    "total_events": 438004,
+    "attack_events": 188,
+    "clean_events": 437816,
+    "attack_bursts": 3,
+    "duration_hours": 1.5361111111111112,
+    "detectors": {
+      "per_source_rate": {
+        "detector_name": "per_source_rate",
+        "event_metrics": {
+          "tp": 0,
+          "fp": 0,
+          "fp_contaminated": 23,
+          "fp_total": 23,
+          "fn": 188,
+          "tn": 437793,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fp_per_hour": 0.0,
+          "total_attacks": 188,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 0,
+          "burst_recall": 0.0,
+          "ttfa_median_seconds": null,
+          "ttfa_mean_seconds": null,
+          "ttfa_list": []
+        },
+        "runtime_ms": 1.5172079997682886
+      },
+      "per_user_rate": {
+        "detector_name": "per_user_rate",
+        "event_metrics": {
+          "tp": 0,
+          "fp": 0,
+          "fp_contaminated": 0,
+          "fp_total": 0,
+          "fn": 188,
+          "tn": 437816,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fp_per_hour": 0.0,
+          "total_attacks": 188,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 0,
+          "burst_recall": 0.0,
+          "ttfa_median_seconds": null,
+          "ttfa_mean_seconds": null,
+          "ttfa_list": []
+        },
+        "runtime_ms": 1.9769169998653524
+      },
+      "improved_isolation_forest": {
+        "detector_name": "improved_isolation_forest",
+        "event_metrics": {
+          "tp": 1,
+          "fp": 0,
+          "fp_contaminated": 13,
+          "fp_total": 13,
+          "fn": 187,
+          "tn": 437803,
+          "precision": 0.07142857142857142,
+          "recall": 0.005319148936170213,
+          "f1": 0.009900990099009901,
+          "fp_per_hour": 0.0,
+          "total_attacks": 188,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 1,
+          "burst_recall": 0.3333333333333333,
+          "ttfa_median_seconds": 1124.316215,
+          "ttfa_mean_seconds": 1124.316215,
+          "ttfa_list": [
+            1124.316215
+          ]
+        },
+        "runtime_ms": 52862.61729100034
+      }
+    }
+  },
+  "password_spray": {
+    "scenario_name": "password_spray",
+    "total_events": 439123,
+    "attack_events": 1307,
+    "clean_events": 437816,
+    "attack_bursts": 3,
+    "duration_hours": 1.5361111111111112,
+    "detectors": {
+      "per_source_rate": {
+        "detector_name": "per_source_rate",
+        "event_metrics": {
+          "tp": 213,
+          "fp": 1,
+          "fp_contaminated": 29,
+          "fp_total": 30,
+          "fn": 1094,
+          "tn": 437786,
+          "precision": 0.8765432098765432,
+          "recall": 0.16296863045141546,
+          "f1": 0.2748387096774194,
+          "fp_per_hour": 0.650994575045208,
+          "total_attacks": 1307,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 3,
+          "burst_recall": 1.0,
+          "ttfa_median_seconds": 289.233688,
+          "ttfa_mean_seconds": 300.008398,
+          "ttfa_list": [
+            289.233688,
+            284.124473,
+            326.667033
+          ]
+        },
+        "runtime_ms": 2.2511250003844907
+      },
+      "per_user_rate": {
+        "detector_name": "per_user_rate",
+        "event_metrics": {
+          "tp": 0,
+          "fp": 0,
+          "fp_contaminated": 0,
+          "fp_total": 0,
+          "fn": 1307,
+          "tn": 437816,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fp_per_hour": 0.0,
+          "total_attacks": 1307,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 0,
+          "burst_recall": 0.0,
+          "ttfa_median_seconds": null,
+          "ttfa_mean_seconds": null,
+          "ttfa_list": []
+        },
+        "runtime_ms": 2.7394580001782742
+      },
+      "improved_isolation_forest": {
+        "detector_name": "improved_isolation_forest",
+        "event_metrics": {
+          "tp": 8,
+          "fp": 1,
+          "fp_contaminated": 25,
+          "fp_total": 26,
+          "fn": 1299,
+          "tn": 437790,
+          "precision": 0.23529411764705882,
+          "recall": 0.00612088752869166,
+          "f1": 0.011931394481730051,
+          "fp_per_hour": 0.650994575045208,
+          "total_attacks": 1307,
+          "total_clean": 437816
+        },
+        "burst_metrics": {
+          "total_bursts": 3,
+          "bursts_detected": 3,
+          "burst_recall": 1.0,
+          "ttfa_median_seconds": 43.963571,
+          "ttfa_mean_seconds": 60.070648000000006,
+          "ttfa_list": [
+            43.963571,
+            38.372456,
+            97.875917
+          ]
+        },
+        "runtime_ms": 53063.86187499993
+      }
+    }
+  }
+}

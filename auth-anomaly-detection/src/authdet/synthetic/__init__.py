@@ -8,6 +8,7 @@ Provides generators for realistic authentication attack scenarios:
 """
 
 from .injector import inject_attacks, AttackInjector
+from .base import AttackGenerator
 from .password_spray import PasswordSprayGenerator
 from .credential_stuffing import CredentialStuffingGenerator
 from .low_and_slow import LowAndSlowGenerator
@@ -15,6 +16,7 @@ from .low_and_slow import LowAndSlowGenerator
 __all__ = [
     'inject_attacks',
     'AttackInjector',
+    'AttackGenerator',
     'PasswordSprayGenerator',
     'CredentialStuffingGenerator',
     'LowAndSlowGenerator',

@@ -1,0 +1,37 @@
+{
+  "created_at": "2025-10-13T17:39:16.603773+00:00",
+  "source_file": "data/raw/auth.txt.gz",
+  "total_raw_events": 2000000,
+  "total_clean_events": 1603174,
+  "nrows_limit": 2000000,
+  "train": {
+    "file": "data/interim/train_clean.parquet",
+    "events": 653307,
+    "start_time": "2015-03-01T00:00:01+00:00",
+    "end_time": "2015-03-01T02:18:16.535714+00:00",
+    "hours": 2.304315476111111,
+    "failure_rate_pct": 0.8429421389943779,
+    "unique_users": 5632,
+    "unique_sources": 4080
+  },
+  "calibration": {
+    "file": "data/interim/calibration_clean.parquet",
+    "events": 431568,
+    "start_time": "2015-03-01T02:18:16.535714+00:00",
+    "end_time": "2015-03-01T03:50:26.892857+00:00",
+    "hours": 1.5362103175000001,
+    "failure_rate_pct": 0.8218867015163311,
+    "unique_users": 5437,
+    "unique_sources": 4058
+  },
+  "test": {
+    "file": "data/interim/test_baseline_clean.parquet",
+    "events": 437816,
+    "start_time": "2015-03-01T03:50:26.892857+00:00",
+    "end_time": "2015-03-01T05:22:37.250000+00:00",
+    "hours": 1.5362103175000001,
+    "failure_rate_pct": 0.8019350594770406,
+    "unique_users": 5499,
+    "unique_sources": 4097
+  }
+}

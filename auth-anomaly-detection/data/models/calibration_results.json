@@ -1,0 +1,173 @@
+{
+  "per_source_rate": {
+    "detector_name": "per_source_rate",
+    "threshold": 28.419535628502796,
+    "threshold_aggregation_method": "harmonic_mean",
+    "threshold_std": 4.08248290463863,
+    "threshold_drift_pct": 14.365058451356916,
+    "threshold_range": [
+      24.0,
+      34.0
+    ],
+    "target_fp_per_hour": 20.0,
+    "actual_fp_per_hour": 26.03810138776782,
+    "time_span_hours": 1.5362103175000001,
+    "actual_fps": 40,
+    "slice_results": [
+      {
+        "detector_name": "per_source_rate",
+        "threshold": 29.0,
+        "target_fp_per_hour": 20.0,
+        "actual_fp_per_hour": 17.6278563656148,
+        "total_events": 143856,
+        "time_span_hours": 0.5105555555555555,
+        "target_fps": 10,
+        "actual_fps": 9,
+        "original_params": {
+          "threshold_60s": 5,
+          "threshold_300s": 10,
+          "name": "per_source_rate"
+        }
+      },
+      {
+        "detector_name": "per_source_rate",
+        "threshold": 24.0,
+        "target_fp_per_hour": 20.0,
+        "actual_fp_per_hour": 19.758507135016465,
+        "total_events": 143856,
+        "time_span_hours": 0.5061111111111111,
+        "target_fps": 10,
+        "actual_fps": 10,
+        "original_params": {
+          "threshold_60s": 5,
+          "threshold_300s": 10,
+          "name": "per_source_rate"
+        }
+      },
+      {
+        "detector_name": "per_source_rate",
+        "threshold": 34.0,
+        "target_fp_per_hour": 20.0,
+        "actual_fp_per_hour": 17.335473515248797,
+        "total_events": 143856,
+        "time_span_hours": 0.5191666666666667,
+        "target_fps": 10,
+        "actual_fps": 9,
+        "original_params": {
+          "threshold_60s": 5,
+          "threshold_300s": 10,
+          "name": "per_source_rate"
+        }
+      }
+    ]
+  },
+  "per_user_rate": {
+    "detector_name": "per_user_rate",
+    "threshold": 56.63897829924203,
+    "threshold_aggregation_method": "harmonic_mean",
+    "threshold_std": 1.247219128924647,
+    "threshold_drift_pct": 2.2020508956485503,
+    "threshold_range": [
+      55.0,
+      58.0
+    ],
+    "target_fp_per_hour": 20.0,
+    "actual_fp_per_hour": 55.98191798370082,
+    "time_span_hours": 1.5362103175000001,
+    "actual_fps": 86,
+    "slice_results": [
+      {
+        "detector_name": "per_user_rate",
+        "threshold": 57.0,
+        "target_fp_per_hour": 20.0,
+        "actual_fp_per_hour": 0.0,
+        "total_events": 143856,
+        "time_span_hours": 0.5105555555555555,
+        "target_fps": 10,
+        "actual_fps": 0,
+        "original_params": {
+          "threshold_60s": 3,
+          "threshold_300s": 8,
+          "name": "per_user_rate"
+        }
+      },
+      {
+        "detector_name": "per_user_rate",
+        "threshold": 55.0,
+        "target_fp_per_hour": 20.0,
+        "actual_fp_per_hour": 7.903402854006587,
+        "total_events": 143856,
+        "time_span_hours": 0.5061111111111111,
+        "target_fps": 10,
+        "actual_fps": 4,
+        "original_params": {
+          "threshold_60s": 3,
+          "threshold_300s": 8,
+          "name": "per_user_rate"
+        }
+      },
+      {
+        "detector_name": "per_user_rate",
+        "threshold": 58.0,
+        "target_fp_per_hour": 20.0,
+        "actual_fp_per_hour": 0.0,
+        "total_events": 143856,
+        "time_span_hours": 0.5191666666666667,
+        "target_fps": 10,
+        "actual_fps": 0,
+        "original_params": {
+          "threshold_60s": 3,
+          "threshold_300s": 8,
+          "name": "per_user_rate"
+        }
+      }
+    ]
+  },
+  "improved_isolation_forest": {
+    "detector_name": "improved_isolation_forest",
+    "threshold": 0.016761480416758075,
+    "threshold_aggregation_method": "median (outlier_filtered)",
+    "threshold_std": 0.00807617549698823,
+    "threshold_drift_pct": 48.18294861898771,
+    "threshold_range": [
+      0.0,
+      0.018807901862463106
+    ],
+    "target_fp_per_hour": 15.0,
+    "actual_fp_per_hour": 7.160477881636151,
+    "time_span_hours": 1.5362103175000001,
+    "actual_fps": 11,
+    "slice_results": [
+      {
+        "detector_name": "improved_isolation_forest",
+        "threshold": 0.018807901862463106,
+        "target_fp_per_hour": 15.0,
+        "actual_fp_per_hour": 9.793253536452665,
+        "total_events": 143856,
+        "time_span_hours": 0.5105555555555555,
+        "target_fps": 7,
+        "actual_fps": 5
+      },
+      {
+        "detector_name": "improved_isolation_forest",
+        "threshold": 0.0,
+        "target_fp_per_hour": 15.0,
+        "actual_fp_per_hour": 15.806805708013174,
+        "total_events": 143856,
+        "time_span_hours": 0.5061111111111111,
+        "target_fps": 7,
+        "actual_fps": 8
+      },
+      {
+        "detector_name": "improved_isolation_forest",
+        "threshold": 0.014715058971053043,
+        "target_fp_per_hour": 15.0,
+        "actual_fp_per_hour": 13.48314606741573,
+        "total_events": 143856,
+        "time_span_hours": 0.5191666666666667,
+        "target_fps": 7,
+        "actual_fps": 7
+      }
+    ]
+  }
+}

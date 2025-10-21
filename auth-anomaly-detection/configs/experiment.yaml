@@ -6,8 +6,8 @@ dataset:
   name: "LANL_auth_logs"
   version: "v1.0"
   timezone: "UTC"
-  date_range: ["2025-03-01", "2025-03-07"]  # 7-day window
-  path_raw: "data/raw/lanl_auth.csv"
+  date_range: null  # No date filtering - LANL uses relative timestamps
+  path_raw: "data/raw/auth.txt.gz"
   
   # Column mappings from LANL dataset to our internal schema
   columns:

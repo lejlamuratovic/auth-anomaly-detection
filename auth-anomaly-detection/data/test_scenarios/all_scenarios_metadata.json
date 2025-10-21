@@ -1,0 +1,68 @@
+{
+  "password_spray": {
+    "scenario_name": "password_spray",
+    "total_events": 439123,
+    "clean_events": 437816,
+    "attack_events": 1307,
+    "attack_ratio_pct": 0.29763870259585584,
+    "num_bursts": 3,
+    "time_range": {
+      "start": "2015-03-01T03:50:27+00:00",
+      "end": "2015-03-01T05:22:37+00:00",
+      "duration_hours": 1.5361111111111112
+    },
+    "config": {
+      "enabled": true,
+      "count": 3,
+      "rate_per_min": 5.0,
+      "target_users": 100,
+      "duration_min": 30,
+      "source_ips": 3,
+      "seed": 42
+    }
+  },
+  "credential_stuffing": {
+    "scenario_name": "credential_stuffing",
+    "total_events": 452785,
+    "clean_events": 437816,
+    "attack_events": 14969,
+    "attack_ratio_pct": 3.305984076327617,
+    "num_bursts": 3,
+    "time_range": {
+      "start": "2015-03-01T03:50:27+00:00",
+      "end": "2015-03-01T05:22:37+00:00",
+      "duration_hours": 1.5361111111111112
+    },
+    "config": {
+      "enabled": true,
+      "count": 3,
+      "rate_per_min": 50.0,
+      "credential_pairs": 200,
+      "duration_min": 10,
+      "source_ips": 10,
+      "seed": 43
+    }
+  },
+  "low_and_slow": {
+    "scenario_name": "low_and_slow",
+    "total_events": 438004,
+    "clean_events": 437816,
+    "attack_events": 188,
+    "attack_ratio_pct": 0.04292198244764888,
+    "num_bursts": 3,
+    "time_range": {
+      "start": "2015-03-01T03:50:27+00:00",
+      "end": "2015-03-01T05:22:37+00:00",
+      "duration_hours": 1.5361111111111112
+    },
+    "config": {
+      "enabled": true,
+      "count": 3,
+      "rate_per_min": 1.0,
+      "target_users": 10,
+      "duration_min": 60,
+      "source_ips": 1,
+      "seed": 44
+    }
+  }
+}
