@@ -1,2 +1,0 @@
-"""Rule-based detectors"""
-s
